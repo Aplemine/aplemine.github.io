@@ -1,6 +1,7 @@
+crie um .html com esse código: 
+
 <!DOCTYPE html>
 <html lang="pt-BR">
-<!-- Seu código completo começa aqui -->
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -9,7 +10,6 @@
 <meta name="theme-color" content="#0F79D0">
 <link rel="preconnect" href="https://images.unsplash.com" />
 <style>
-/* CSS mantido exatamente como você enviou */
 :root{ --brand:#0F79D0; --brand2:#45B36B; --bg:#f7f9fc; --text:#222; --muted:#606775; --card:#fff; --shadow:0 8px 24px rgba(0,0,0,.08); }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -84,7 +84,176 @@ footer a{color:#fff;text-decoration:none}
 </style>
 </head>
 <body>
-<!-- HTML e conteúdo original continuam daqui -->
-<!-- ... (todo o HTML que você colou, sem alterações) ... -->
+<a class="skip" href="#inicio">Pular para o conteúdo</a>
+<header>
+  <div class="hwrap" role="navigation" aria-label="Menu principal">
+    <div class="brand">Escola Sem Fronteira</div>
+    <div class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList" aria-label="Abrir menu">☰</div>
+    <nav>
+      <ul id="navList">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#oquefazemos">O que fazemos</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#impactos">Impactos</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contatos">Contatos</a></li>
+        <li><a class="btn btn-primary" style="padding:8px 12px" href="https://wa.me/5541998750046?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20ONG%20Escola%20Sem%20Fronteiras." target="_blank" rel="noopener">Quero Apoiar</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section id="inicio" class="hero" role="banner">
+  <div class="wrap center">
+    <h1>Transformando vidas pelo conhecimento</h1>
+    <p class="lead">Aulas de reforço, diagnóstico pedagógico e mentoria para alunos com dificuldades — encontros <b>via Discord ou WhatsApp</b>. Com a sua ajuda, a aprendizagem acontece.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://wa.me/5541998750046?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20ONG%20Escola%20Sem%20Fronteiras." target="_blank" rel="noopener">Apoiar via WhatsApp</a>
+      <a class="btn btn-ghost" href="#sobre">Saiba mais</a>
+    </div>
+  </div>
+</section>
+
+<section id="sobre" aria-labelledby="h-sobre">
+  <div class="wrap center">
+    <h2 id="h-sobre">Sobre a Escola Sem Fronteira</h2>
+    <p class="lead">Nossa missão é eliminar barreiras de aprendizagem com aulas que respeitam o ritmo de cada aluno. Atuamos em parceria com famílias e escolas para garantir evoluções reais.</p>
+    <img class="img mt" loading="lazy" src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1300&q=80" alt="Crianças em atividade cultural com educadores">
+  </div>
+</section>
+
+<section id="oquefazemos" aria-labelledby="h-fazemos">
+  <div class="wrap">
+    <h2 id="h-fazemos" class="center">O que fazemos</h2>
+    <p class="lead center">Nossas atividades acontecem <b>via Discord ou WhatsApp</b>, para alcançar alunos onde eles estiverem.</p>
+    <div class="grid">
+      <article class="card"><h3>Aulas Personalizadas</h3><p>Planos individuais em leitura, escrita e matemática, com materiais digitais e encontros on-line.</p></article>
+      <article class="card"><h3>Diagnóstico Pedagógico</h3><p>Mapeamento de dificuldades com instrumentos simples e metas por bimestre.</p></article>
+      <article class="card"><h3>Trilhas & Mentoria</h3><p>Trilhas por competência e mentoria semanal para criar hábito de estudo.</p></article>
+      <article class="card"><h3>Envolvimento da Família</h3><p>Orientações práticas para responsáveis acompanharem tarefas e rotina.</p></article>
+    </div>
+    <div class="center" style="margin-top:14px">
+      <a class="btn btn-primary" href="https://wa.me/5541998750046?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20ONG%20Escola%20Sem%20Fronteiras.%20Quero%20conhecer%20as%20aulas." target="_blank" rel="noopener">Quero conhecer as aulas</a>
+    </div>
+  </div>
+</section>
+
+<section id="projetos" aria-labelledby="h-projetos">
+  <div class="wrap">
+    <h2 id="h-projetos" class="center">Nossos Projetos</h2>
+    <div class="grid">
+      <article class="card">
+        <img class="img" loading="lazy" src="https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=1200&q=80" alt="Aula de reforço escolar" />
+        <h3>Reforço Escolar (on-line)</h3>
+        <p>Turmas reduzidas no Discord e atendimentos rápidos via WhatsApp. Foco nas bases de leitura e matemática.</p>
+        <div class="actions"><a class="btn btn-primary" href="#" data-project="Reforço Escolar">Apoiar via WhatsApp</a></div>
+      </article>
+      <article class="card">
+        <img class="img" loading="lazy" src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=1200&q=80" alt="Crianças lendo em roda" />
+        <h3>Oficinas de Leitura (on-line)</h3>
+        <p>Mediação de leitura com salas no Discord e acompanhamento contínuo por WhatsApp.</p>
+        <div class="actions"><a class="btn btn-primary" href="#" data-project="Oficinas de Leitura">Apoiar via WhatsApp</a></div>
+      </article>
+      <article class="card">
+        <img class="img" loading="lazy" src="https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=1200&q=80" alt="Teatro e artes com crianças" />
+        <h3>Atividades Culturais (on-line)</h3>
+        <p>Oficinas criativas com transmissões pelo Discord e feedback por WhatsApp.</p>
+        <div class="actions"><a class="btn btn-primary" href="#" data-project="Atividades Culturais">Apoiar via WhatsApp</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="impactos" aria-labelledby="h-impacto">
+  <div class="wrap">
+    <h2 id="h-impacto" class="center">Nossos Impactos</h2>
+    <p class="lead center">Resultados que mostram a transformação na aprendizagem.</p>
+    <div class="kpis">
+      <div class="kpi"><h3>500+</h3><p>Alunos atendidos</p></div>
+      <div class="kpi"><h3>2.000+</h3><p>Horas de aula</p></div>
+      <div class="kpi"><h3>85%</h3><p>Melhora em leitura e matemática</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="h-faq">
+  <div class="wrap">
+    <h2 id="h-faq" class="center">Perguntas Frequentes</h2>
+    <div class="faq">
+      <details><summary>Como posso doar?</summary><p>Use os botões “Apoiar via WhatsApp”. Abriremos uma conversa com a mensagem: <i>“Olá, gostaria de falar com a ONG Escola Sem Fronteiras.”</i></p></details>
+      <details><summary>As aulas são presenciais?</summary><p>Hoje nossas atividades acontecem <b>via Discord ou WhatsApp</b>, para alcançar mais estudantes.</p></details>
+      <details><summary>Qual o horário de atendimento?</summary><p>De segunda a sexta, das 8h às 17h.</p></details>
+      <details><summary>Onde ficam as atividades?</summary><p>Curitiba/PR — Rua Exemplo, 123 (administração). Atendimentos pedagógicos são on-line.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contatos" aria-labelledby="h-contatos">
+  <div class="wrap center">
+    <h2 id="h-contatos">Contatos</h2>
+    <p class="lead">Parcerias, dúvidas e apoios: fale com a equipe pelo WhatsApp (mensagem já vem pronta).</p>
+    <div class="grid">
+      <div class="card"><h3>WhatsApp</h3><p>(41) 99875-0046</p><a class="btn btn-primary" target="_blank" rel="noopener" href="https://wa.me/5541998750046?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20ONG%20Escola%20Sem%20Fronteiras.">Enviar mensagem</a></div>
+      <div class="card"><h3>Discord</h3><p>Usamos salas seguras no Discord para aulas e oficinas.</p><a class="btn btn-primary" href="#" onclick="alert('Para entrar no nosso Discord, solicite o convite pelo WhatsApp.');return false;">Pedir convite</a></div>
+      <div class="card"><h3>E-mail</h3><p>contato@escolasemfronteira.org</p><a class="btn btn-primary" target="_blank" rel="noopener" href="mailto:contato@escolasemfronteira.org?subject=Contato%20-%20Escola%20Sem%20Fronteira">Enviar e-mail</a></div>
+    </div>
+    <img class="img mt" loading="lazy" src="https://images.unsplash.com/photo-1593113598332-cd5e7c421d8b?auto=format&fit=crop&w=1200&q=80" alt="Contato e comunicação por mensagem" />
+  </div>
+</section>
+
+<a class="float-wa" href="https://wa.me/5541998750046?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20ONG%20Escola%20Sem%20Fronteiras." target="_blank" aria-label="Fale no WhatsApp" rel="noopener">💬</a>
+<div class="cb-btn" id="cbBtn" title="Chat do site">🤖</div>
+
+<div class="cb" id="cb" aria-live="polite">
+  <div class="cb-head">Assistente Escola Sem Fronteira <button id="cbClose" aria-label="Fechar chat" style="background:transparent;border:0;color:#fff;font-size:18px;cursor:pointer">✖</button></div>
+  <div class="cb-body" id="cbBody">
+    <div class="msg bot">Olá! Posso ajudar com <b>doações</b>, <b>projetos</b>, <b>endereço</b>, <b>horário</b> ou <b>contato</b>. As aulas são via <b>Discord</b> ou <b>WhatsApp</b>.</div>
+    <div class="quick" id="cbQuick"><span class="chip">Quero doar</span><span class="chip">Projetos</span><span class="chip">Endereço</span><span class="chip">Horário</span><span class="chip">Contato</span></div>
+  </div>
+  <div class="cb-input"><input id="cbInput" type="text" placeholder="Digite sua pergunta e pressione Enter…" aria-label="Mensagem" /><button id="cbSend">Enviar</button></div>
+</div>
+
+<footer role="contentinfo">
+  <div class="fwrap">
+    <div><h3>Escola Sem Fronteira</h3><p>Transformando vidas pelo conhecimento.<br/>Curitiba/PR • Brasil</p></div>
+    <div><h4>Links</h4><p><a href="#oquefazemos">O que fazemos</a><br/><a href="#projetos">Projetos</a><br/><a href="#impactos">Impactos</a></p></div>
+    <div><h4>Apoio</h4><p><a href="https://wa.me/5541998750046?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20ONG%20Escola%20Sem%20Fronteiras." target="_blank" rel="noopener">Doar via WhatsApp</a></p></div>
+  </div>
+  <div class="copy">© 2025 Escola Sem Fronteira — Todos os direitos reservados.</div>
+</footer>
+
+<script>
+const WHATSAPP = '5541998750046';
+const wa = (msg)=>`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
+/* NAV */
+const navToggle = document.getElementById('navToggle');
+const navList = document.getElementById('navList');
+navToggle?.addEventListener('click', ()=>{ const open = navList.classList.toggle('open'); navToggle.setAttribute('aria-expanded', open ? 'true' : 'false'); });
+/* Projetos -> WA */
+document.querySelectorAll('[data-project]').forEach(el=>{ el.addEventListener('click', (e)=>{ e.preventDefault(); const proj = el.getAttribute('data-project'); window.open(wa(`Olá, gostaria de falar com a ONG Escola Sem Fronteiras. Quero apoiar o projeto ${proj}.`),'_blank'); }); });
+/* Chatbot */
+const cb = document.getElementById('cb');
+const cbBtn = document.getElementById('cbBtn');
+const cbClose = document.getElementById('cbClose');
+const cbBody = document.getElementById('cbBody');
+const cbInput = document.getElementById('cbInput');
+const cbSend = document.getElementById('cbSend');
+const cbQuick = document.getElementById('cbQuick');
+cbBtn.addEventListener('click', ()=> cb.classList.toggle('open'));
+cbClose.addEventListener('click', ()=> cb.classList.remove('open'));
+function addMsg(html, who='bot'){ const div = document.createElement('div'); div.className = `msg ${who}`; div.innerHTML = html; cbBody.appendChild(div); cbBody.scrollTop = cbBody.scrollHeight; }
+function typing(){ const t = document.createElement('div'); t.className = 'typing'; t.textContent = 'Digitando…'; cbBody.appendChild(t); cbBody.scrollTop = cbBody.scrollHeight; return t; }
+function has(s, ...w){ s=s.toLowerCase(); return w.some(x=>s.includes(x)); }
+function route(q){ const s = q.toLowerCase(); if (has(s,'doar','doação','apoiar','contribuir','ajudar')){ if (has(s,'reforço','reforco')) return {type:'wa', url:wa('Olá, gostaria de falar com a ONG Escola Sem Fronteiras. Quero apoiar o projeto Reforço Escolar.')}; if (has(s,'leitura','oficina')) return {type:'wa', url:wa('Olá, gostaria de falar com a ONG Escola Sem Fronteiras. Quero apoiar o projeto Oficinas de Leitura.')}; if (has(s,'cultura','cultural','música','musica','teatro','arte')) return {type:'wa', url:wa('Olá, gostaria de falar com a ONG Escola Sem Fronteiras. Quero apoiar o projeto Atividades Culturais.')}; return {type:'wa', url:wa('Olá, gostaria de falar com a ONG Escola Sem Fronteiras. Quero apoiar a ONG.')} }
+  if (has(s,'projeto','projetos','o que fazem')){ return {type:'text', html:`Atuamos online (<b>Discord</b> e <b>WhatsApp</b>) com três frentes: <b>Reforço Escolar</b>, <b>Oficinas de Leitura</b> e <b>Atividades Culturais</b>.`}; }
+  if (has(s,'endereço','endereco','onde fica','local','localização','localizacao')){ return {type:'text', html:'Estamos em <b>Curitiba/PR</b> — Rua Exemplo, 123 (administração). As atividades são on-line via Discord/WhatsApp.'}; }
+  if (has(s,'horário','horario','funciona','aberto','atendimento')){ return {type:'text', html:'Atendemos <b>segunda a sexta</b>, das <b>8h às 17h</b>.'}; }
+  if (has(s,'contato','falar','telefone','whatsapp','email','e-mail')){ return {type:'text', html:`Clique para falar: <a target="_blank" href="${wa('Olá, gostaria de falar com a ONG Escola Sem Fronteiras.')}">Abrir WhatsApp</a>`}; }
+  return {type:'fallback', html:'Não entendi 🤔. Tente uma das opções abaixo:'}; }
+function send(){ const q = cbInput.value.trim(); if(!q) return; addMsg(q, 'user'); cbInput.value=''; const t = typing(); setTimeout(()=>{ t.remove(); const r = route(q); if(r.type==='text'){ addMsg(r.html,'bot'); } else if(r.type==='wa'){ addMsg('Perfeito! Vou abrir o WhatsApp para você.','bot'); addMsg(`<a class="btn btn-primary" target="_blank" href="${r.url}">Abrir WhatsApp</a>`,'bot'); window.open(r.url,'_blank'); } else { addMsg(r.html,'bot'); const box=document.createElement('div'); box.className='quick'; ['Quero doar','Projetos','Endereço','Horário','Contato'].forEach(s=>{ const chip=document.createElement('span'); chip.className='chip'; chip.textContent=s; chip.onclick=()=>{ cbInput.value=s; send(); }; box.appendChild(chip); }); cbBody.appendChild(box); cbBody.scrollTop = cbBody.scrollHeight; } }, 600);} 
+cbSend.addEventListener('click', send); cbInput.addEventListener('keydown', e=>{ if(e.key==='Enter'){ e.preventDefault(); send(); }});
+cbQuick.querySelectorAll('.chip').forEach(c=> c.addEventListener('click', ()=>{ cbInput.value=c.textContent; send(); }));
+</script>
 </body>
 </html>
